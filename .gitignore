@@ -17,6 +17,9 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+# Player character data (server-side saves)
+players/*.json
+
 # =========================
 # Operating System Files
 # =========================

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\\\Program Files\\\\Git\\\\mingw64\\\\bin\\\\pdftotext.exe\" -f 11 -l 12 -enc UTF-8 \"d:/Dev/Excelsior/Sheet/Masques-Livrets.pdf\" -)",
+      "Bash(\"C:\\\\Program Files\\\\Git\\\\mingw64\\\\bin\\\\pdftotext.exe\" -f 15 -l 16 -enc UTF-8 \"d:/Dev/Excelsior/Sheet/Masques-Livrets.pdf\" -)"
+    ]
+  }
+}

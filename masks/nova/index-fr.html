@@ -1,0 +1,251 @@
+<!doctype html>
+
+<html lang="fr">
+<head>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+  	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-87348180-2"></script>
+  	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+
+		gtag('config', 'UA-87348180-2');
+	</script>
+	<meta charset="utf-8">
+	<title>Masks RPG Fiche de Personnage - La Nova v1.01 | Adventure For Hire</title>
+	<meta name="description" content="Masks RPG Livret Adaptatif">
+	<meta name="author" content="Joe Fulgham">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+	<link rel="shortcut icon" href="https://adventureforhire.com/wp-content/uploads/2016/11/cropped-header-hello.jpg"  />
+	<link rel="stylesheet" href="../css/has-float-label.css"/>
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:title" content="Masks RPG Livret Adaptatif" />
+	<meta name="twitter:site" content="@joefulgham" />
+	<meta name="twitter:description" content="Une fiche de personnage web qui stocke et charge ses données via le hashtag. Mettez en favori pour sauvegarder !" />
+	<meta name="twitter:image" content="https://sheet.adventureforhire.com/masks/images/sheet-masks-social.jpg" />
+	<meta name="twitter:image-alt" content="[Logo affiché sur l'illustration du jeu]" >
+	<meta property="og:image" content="https://sheet.adventureforhire.com/masks/images/sheet-masks-social.jpg">
+	<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+	<script src="../../js/charsheet.js"></script>
+	<link rel="stylesheet" href="../css/sheet.css"/>
+	<!--[if lt IE 9]>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script>
+	<![endif]-->
+</head>
+
+<body>
+	<header><h1>Masks RPG Livret - La Nova</h1></header>
+	<form id="charSheet">
+		<img src="https://sheet.adventureforhire.com/masks/images/portrait-nova.jpg" id="charImage" /><br />
+		Tu es une source de pouvoir. Canalise-le, et tu peux refaçonner le monde à ta guise. Déchaîne-le, et tu peux accomplir des miracles. C'est merveilleux… et terrifiant. Perds le contrôle ne serait-ce qu'une seconde, et d'autres personnes se font blesser.
+		<div style="white-space: nowrap;">
+			<label class="has-float-label">
+			<input type="text" name="charName" id="charName" placeholder="Nom de héros" />
+			<span>Nom de héros</span>
+			</label>
+			<label class="has-float-label">
+			<input type="text" name="realName" id="realName" placeholder="Nom civil" />
+			<span>Nom civil</span>
+			</label>
+			<label class="has-float-label">
+			<input type="url" name="charPortraitURI" id="charPortraitURI" placeholder="URI du portrait" value="https://sheet.adventureforhire.com/masks/images/portrait-nova.jpg" data-original-value="https://sheet.adventureforhire.com/masks/images/portrait-nova.jpg" />
+			<span>URI du portrait</span>
+			</label>
+		</div>
+		<h2>Apparence</h2>
+		<input type="text" name="genders" list="genders" placeholder=""/>
+		<input type="text" name="race" list="races" placeholder=""/>
+		<input type="text" name="skin" list="skins" placeholder=""/>
+		<input type="text" name="clothing" list="clothing" placeholder=""/>
+		<input type="text" name="costume" list="costumes" placeholder=""/>
+		<datalist id="genders">
+			<option value="ambigu">
+			<option value="homme">
+			<option value="variable">
+			<option value="transgenre">
+			<option value="femme">
+		</datalist>
+		<datalist id="races">
+			<option value="asiatique">
+			<option value="noir">
+			<option value="latino">
+			<option value="indigène">
+			<option value="moyen-oriental">
+			<option value="blanc">
+		</datalist>
+		<datalist id="skins">
+			<option value="peau luisante">
+			<option value="peau non organique">
+			<option value="peau marquée">
+			<option value="peau normale">
+		</datalist>
+		<datalist id="clothing">
+			<option value="tenue à la mode">
+			<option value="tenue décontractée">
+			<option value="tenue habillée">
+			<option value="tenue sombre">
+		</datalist>
+		<datalist id="costumes">
+			<option value="costume coloré">
+			<option value="uniforme">
+			<option value="costume mythologique">
+			<option value="costume fantastique">
+			<option value="pas de costume">
+		</datalist>
+		<h2>Pouvoirs</h2>
+		<p>Tu peux fondamentalement contrôler le monde autour de toi. Choisis une option dans cette liste comme base générale de ton contrôle.</p>
+		<div class="abilities">
+			<span class="nowrap"><input type="checkbox" name="abilityOne" id="abilityOne" value="telekinesis and telepathy"><label for="abilityOne"> télékinésie et télépathie</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilityTwo" id="abilityTwo" value="sorcery"><label for="abilityTwo"> sorcellerie</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilityThree" id="abilityThree" value="biokinesis"><label for="abilityThree"> biokinésie</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilityfour" id="abilityFour" value="elemental control"><label for="abilityFour"> contrôle des éléments</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilityFive" id="abilityFive" value="gravity manipulation"><label for="abilityFive"> manipulation de la gravité</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilitySix" id="abilitySix" value="cosmic energies"><label for="abilitySix"> énergies cosmiques</label></span>
+		</div>
+		<h2>Étiquettes</h2>
+		<p>(à la création, ajoute +1 à l'étiquette de ton choix)</p>
+		<div class="labels" style="max-width: 10em;">
+			<p>Dangereux <input type="number" name="charDanger" min="-2" max="3" value="1" class="alignRight" /></p>
+			<p>Différent <input type="number" name="charFreak" min="-2" max="3" value="2" class="alignRight" /></p>
+			<p>Sauveur <input type="number" name="charSavior" min="-2" max="3" value="0" class="alignRight" /></p>
+			<p>Supérieur <input type="number" name="charSuperior" min="-2" max="3" value="0" class="alignRight" /></p>
+			<p>Normal <input type="number" name="charMundane" min="-2" max="3" value="-1" class="alignRight" /></p>
+		</div>
+		<div class="conditions">
+			<h2>États émotionnels</h2>
+			<input type="checkbox" name="conAfraid" id="conAfraid" value="Afraid"><label for="conAfraid"> Effrayé</label> (-2 pour affronter directement ; récupération : s'enfuir devant une difficulté)<br />
+			<input type="checkbox" name="conAngry" id="conAngry" value="Angry"><label for="conAngry"> Furieux</label> (-2 pour réconforter ou soutenir ou percer le masque ; récupération : blesser quelqu'un ou détruire quelque chose d'important)<br />
+			<input type="checkbox" name="conGuilty" id="conGuilty" value="Guilty"><label for="conGuilty"> Coupable</label> (-2 pour provoquer ou évaluer la situation ; récupération : faire un sacrifice pour absoudre sa culpabilité)<br />
+			<input type="checkbox" name="conHopeless" id="conHopeless" value="Hopeless"><label for="conHopeless"> Désespéré</label> (-2 pour déchaîner tes pouvoirs ; récupération : s'abandonner à la facilité)<br />
+			<input type="checkbox" name="conInsecure" id="conInsecure" value="Insecure"><label for="conInsecure"> Démoralisé</label> (-2 pour défendre ou rejeter l'influence ; récupération : se lancer dans une action imprudente sans en parler à l'équipe)<br />
+		</div>
+		<div class="backstory">
+			<h2>Histoire</h2>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryOne" placeholder="Quand as-tu utilisé ton pouvoir pour la première fois ?"></textarea>
+			<span>Quand as-tu utilisé ton pouvoir pour la première fois ?</span>
+			</label>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryTwo" placeholder="Qui est la première personne que tu as accidentellement blessée avec ton pouvoir ?"></textarea>
+			<span>Qui est la première personne que tu as accidentellement blessée avec ton pouvoir ?</span>
+			</label>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryThree" placeholder="Qui, en dehors de l'équipe, t'aide à contrôler tes pouvoirs ?"></textarea>
+			<span>Qui, en dehors de l'équipe, t'aide à contrôler tes pouvoirs ?</span>
+			</label>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryFour" placeholder="Pourquoi continues-tu à utiliser tes pouvoirs ?"></textarea>
+			<span>Pourquoi continues-tu à utiliser tes pouvoirs ?</span>
+			</label>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryFive" placeholder="Pourquoi l'équipe a-t-elle de l'importance pour toi ?"></textarea>
+			<span>Pourquoi l'équipe a-t-elle de l'importance pour toi ?</span>
+			</label>
+			<p>Une fois que tu as fini de décrire ton histoire, présente ton personnage aux autres joueurs, puis détermine ce qui est survenu quand ton équipe s'est réunie pour la première fois, tes relations avec les autres membres, et qui a de l'influence sur toi.</p>
+		</div>
+		<h2>Quand notre équipe s'est réunie pour la première fois…</h2>
+		<p>Nous avons détruit les alentours lors de notre combat.</p>
+		<label class="has-float-label">
+			<textarea rows="1" name="firstTogether" placeholder="Où était-ce ? Qu'est-ce que nous avons détruit exactement ?"></textarea>
+			<span>Où était-ce ? Qu'est-ce que nous avons détruit exactement ?</span>
+		</label>
+		<h2>Relations</h2>
+			Tu traînes tout le temps avec <textarea rows="1" name="relationshipOne" class="inline"></textarea> pour te défouler.<br />
+			Une fois, tu as blessé <textarea rows="1" name="relationshipTwo" class="inline"></textarea> quand tu as perdu le contrôle de tes pouvoirs.<br />
+		<h2>Influence</h2>
+		<p>Choisis ton attitude : <select name="demeanor" id="demeanor"><option value="happy facade">Faussement heureux</option><option value="locked down">Renfermé</option></select></p>
+		<p>Si tu choisis faussement heureux, donne de l'influence à trois membres de l'équipe.</p>
+		<p>Si tu choisis renfermé, donne de l'influence à un seul membre de l'équipe.</p>
+		<label class="has-float-label">
+			<textarea rows="1" name="influenceNotes" placeholder="Notes d'influence" style="height: 50px;"></textarea>
+			<span>Notes d'influence</span>
+		</label>
+		<div class="moves">
+			<h2>Accumulation</h2>
+			<p>Quand tu accumules ton pouvoir, fais un jet +nombre d'états émotionnels cochés. Sur une réussite, prends 3 accumulations. Sur un 7-9, coche un état émotionnel. Sur un 6-, prends 2 accumulations et coche trois états émotionnels.</p>
+			<p>Dépense tes accumulations pour déclencher tes Embrasements. Tu perds toutes tes accumulations à la fin de la scène.</p>
+			<p>Choisis quatre Embrasements.</p>
+			<div class="charMove">
+				<input type="checkbox" name="moveOne" id="moveOne" value="Reality storm"><label for="moveOne"> Tempête de réalité :</label> Tu canalises une rafale destructrice avec tes pouvoirs. Dépense une accumulation pour <b>affronter directement une menace</b> avec tes pouvoirs, en utilisant +Différent au lieu de +Dangereux. Si tu fais cela cependant, tu causeras des dommages collatéraux involontaires à moins que tu ne dépenses une autre accumulation.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveTwo" id="moveTwo" value="Shielding"><label for="moveTwo"> Bouclier :</label>
+				Tu invoques un champ protecteur pour arrêter un danger. Dépense une accumulation pour <b>défendre</b> quelqu'un d'autre contre une menace immédiate, en utilisant +Différent au lieu de +Sauveur.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveThree" id="moveThree" value="Constructs"><label for="moveThree"> Automates :</label>
+				Dépense une accumulation pour créer n'importe quel objet avec tes pouvoirs, jusqu'à la taille d'une personne. Dépense une autre accumulation pour l'animer indépendamment de toi. L'automate se dissout à la fin de la scène.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveFour" id="moveFour" value="Moat"><label for="moveFour"> Barrière impénétrable :</label>
+				Dépense une accumulation pour créer une barrière qui retiendra les menaces aussi longtemps que tu gardes ton attention dessus. Le MJ peut te demander de dépenser une autre accumulation si la barrière est menacée par des ennemis particulièrement puissants.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveFive" id="moveFive" value="Worship"><label for="moveFive"> Culte :</label>
+				Tu fais un étalage de puissance phénoménal. Dépense une accumulation pour susciter d'une audience le silence, le respect et l'attention quand tu <b>déchaînes tes pouvoirs</b>.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveSix" id="moveSix" value="Move"><label for="moveSix"> Déplacement :</label>
+				Dépense une accumulation pour te déplacer à l'endroit que tu souhaites dans la scène, traversant ou évitant toute barrière ou entrave sur ton chemin. Dépense une autre accumulation pour te déplacer dans n'importe quel lieu où tu as déjà été.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveSeven" id="moveSeven" value="Boost"><label for="moveSeven"> Stimulant :</label>
+				Dépense une accumulation pour décupler les efforts d'un membre de l'équipe avec tes pouvoirs, en lui donnant un +1 à son jet comme si tu avais utilisé un point d'équipe.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveEight" id="moveEight" value="Overcharge"><label for="moveEight"> Surcharge :</label>
+				Tu canalises la pleine capacité de tes pouvoirs incroyables pour surmonter un obstacle, refondre ton environnement, ou étendre tes sens. Dépense deux accumulations pour obtenir un 10+ quand tu <b>déchaînes tes pouvoirs</b>.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveNine" id="moveNine" value="Elemental awareness"><label for="moveNine"> Conscience élémentaire :</label>
+				Dépense une accumulation et coche un état émotionnel pour ouvrir ton esprit au monde qui t'entoure à l'aide de tes pouvoirs. Tu peux poser n'importe quelle question (mais une seule) à propos du monde qui t'entoure, et le MJ répondra honnêtement.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveTen" id="moveTen" value="Snatch"><label for="moveTen"> Arracher :</label>
+				Dépense une accumulation afin d'utiliser tes pouvoirs pour saisir n'importe quel objet d'une taille inférieure ou égale à celle d'une personne, tenu par une personne que tu vois.
+			</div>
+		</div>
+		<div>
+		<h2>Moment de Vérité</h2>
+		<p>Ton esprit s'ouvre, et tu peux voir le monde autour de toi comme jamais auparavant. Tu peux le contrôler, à volonté, avec facilité. Bien sûr, distordre la réalité peut avoir des conséquences, mais quand tu deviens tel un dieu… comment pourrais-tu t'inquiéter ?</p>
+		<label for="truthUnlockOne"> Déverrouiller 1 :</label> <input type="checkbox" name="truthUnlockOne" id="truthUnlockOne"><label for="truthUsedOne"> Utiliser 1 :</label> <input type="checkbox" name="truthUsedOne" id="truthUsedOne">
+		<label for="truthUnlockTwo"> Déverrouiller 2 :</label> <input type="checkbox" name="truthUnlockTwo" id="truthUnlockTwo"><label for="truthUsedTwo"> Utiliser 2 :</label> <input type="checkbox" name="truthUsedTwo" id="truthUsedTwo">
+	</div>
+	<div>
+		<h2>Manœuvres d'équipe</h2>
+		<p>Quand tu célèbres une victoire avec quelqu'un, demande-lui s'il y a de la peur dans ses yeux quand il te regarde. S'il répond non, tu as +1 à suivre et tu peux cocher un potentiel. S'il répond oui, augmente immédiatement ton étiquette Dangereux au détriment de ton étiquette Sauveur.</p>
+		<p>Quand tu partages une vulnérabilité ou une faiblesse avec quelqu'un, dis-lui comment il pourrait t'arrêter, s'il fallait en venir là. Donne-lui de l'influence sur toi et récupère d'un état émotionnel.</p>
+	</div>
+	<div><h2>Potentiel</h2>
+		<p>Quand tu obtiens un 6 ou moins, coche un potentiel.</p>
+		<div><input type="checkbox" name="potentialOne" id="potentialOne"><input type="checkbox" name="potentialTwo" id="potentialTwo"><input type="checkbox" name="potentialThree" id="potentialThree"><input type="checkbox" name="potentialFour" id="potentialFour"><input type="checkbox" name="potentialFive" id="potentialFive"> </div>
+	</div>
+	<div><h2>Progression</h2>
+		<p>Quand toutes tes cases de potentiel sont cochées, tu progresses. Choisis dans la liste.</p>
+		<input type="checkbox" name="advanceOne" id="advanceOne"> Prends une manœuvre spéciale d'un autre livret<br />
+		<input type="checkbox" name="advanceTwo" id="advanceTwo"> Prends une manœuvre spéciale d'un autre livret<br />
+		<input type="checkbox" name="advanceThree" id="advanceThree"> Quelqu'un perd son influence sur toi pour toujours ; ajoute 1 à une de tes étiquettes<br />
+		<input type="checkbox" name="advanceFour" id="advanceFour"> Réarrange tes étiquettes comme tu le souhaites et ajoute 1 à l'une d'elles<br />
+		<input type="checkbox" name="advanceFive" id="advanceFive"> Déverrouille ton Moment de Vérité<br />
+		<input type="checkbox" name="advanceSix" id="advanceSix"> Déverrouille trois nouveaux embrasements<br />
+		<input type="checkbox" name="advanceSeven" id="advanceSeven"> Déverrouille trois nouveaux embrasements<br />
+		<input type="checkbox" name="advanceEight" id="advanceEight"> Prends le Cœur de Brute du livret de la Brute<br />
+		<p>Quand tu as coché au moins cinq des cases ci-dessus, tu peux cocher les cases ci-dessous.</p>
+		<input type="checkbox" name="advanceNine" id="advanceNine"> Déverrouille ton Moment de Vérité une deuxième fois<br />
+		<input type="checkbox" name="advanceTen" id="advanceTen"> Change de livret<br />
+		<input type="checkbox" name="advanceEleven" id="advanceEleven"> Prends une manœuvre d'adulte<br />
+		<input type="checkbox" name="advanceTwelve" id="advanceTwelve"> Prends une manœuvre d'adulte<br />
+		<input type="checkbox" name="advanceThirteen" id="advanceThirteen"> Verrouille une étiquette et ajoute 1 à une étiquette de ton choix<br />
+		<input type="checkbox" name="advanceFourteen" id="advanceFourteen"> Prends ta retraite ou deviens un parangon de la ville<br />
+	</div>
+	<h2>Autres manœuvres</h2>
+			<textarea rows=8 name="otherMoves" style="width: 100%;"></textarea>
+	</form>
+	<div class="credits">
+		Masks RPG <a href="https://sheet.adventureforhire.com/">Fiche de Personnage</a> - Sauvegardez et mettez en favori pour stocker votre personnage.<br />by <a href="https://joefulgham.com/">Joe Fulgham</a> / <a href="https://adventureforhire.com/">Adventure For Hire</a><br />Twitter: <a href="https://twitter.com/joefulgham/">@joefulgham</a> | Facebook: <a href="https://www.facebook.com/joefulgham/">/joefulgham</a> | Twitch: <a href="https://www.twitch.tv/joefulgham/">joefulgham</a> | PayPal: <a href="https://paypal.me/joefulgham">joefulgham</a> | <a href="https://ko-fi.com/joefulgham/">Buy me a coffee</a><br />
+		Procurez-vous <a href="https://www.magpiegames.com/masks/">Masks RPG ici</a> !
+	</div>
+
+</body>
+</html>

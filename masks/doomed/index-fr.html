@@ -1,0 +1,280 @@
+<!doctype html>
+
+<html lang="fr">
+<head>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+  	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-87348180-2"></script>
+  	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+
+		gtag('config', 'UA-87348180-2');
+	</script>
+	<meta charset="utf-8">
+	<title>Masks RPG Fiche de Personnage - Le Condamné v1.1 | Adventure For Hire</title>
+	<meta name="description" content="Masks RPG Livret Adaptatif">
+	<meta name="author" content="Joe Fulgham">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+	<link rel="shortcut icon" href="https://adventureforhire.com/wp-content/uploads/2016/11/cropped-header-hello.jpg"  />
+	<link rel="stylesheet" href="../css/has-float-label.css"/>
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:title" content="Masks RPG Livret Adaptatif" />
+	<meta name="twitter:site" content="@joefulgham" />
+	<meta name="twitter:description" content="Une fiche de personnage web qui stocke et charge ses données via le hashtag. Mettez en favori pour sauvegarder !" />
+	<meta name="twitter:image" content="https://sheet.adventureforhire.com/masks/images/sheet-masks-social.jpg" />
+	<meta name="twitter:image-alt" content="[Logo affiché sur l'illustration du jeu]" >
+	<meta property="og:image" content="https://sheet.adventureforhire.com/masks/images/sheet-masks-social.jpg">
+	<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+	<script src="../../js/charsheet.js"></script>
+	<link rel="stylesheet" href="../css/sheet.css"/>
+	<!--[if lt IE 9]>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script>
+	<![endif]-->
+</head>
+
+<body>
+	<header><h1>Masks RPG Livret - Le Condamné</h1></header>
+	<form id="charSheet">
+		<img src="https://sheet.adventureforhire.com/masks/images/portrait-doomed.jpg" id="charImage" /><br />
+		Quelque chose dans tes pouvoirs te condamne à une fin tragique. C'est juste une question de temps avant que tu doives affronter ton destin. Jusque là, cependant, tu as un ennemi juré, une Némésis qui doit être combattue, et un monde qui doit être sauvé. Après tout, il vaut mieux s'embraser que juste disparaître...
+		<div style="white-space: nowrap;">
+			<label class="has-float-label">
+			<input type="text" name="charName" id="charName" placeholder="Nom de héros" />
+			<span>Nom de héros</span>
+			</label>
+			<label class="has-float-label">
+			<input type="text" name="realName" id="realName" placeholder="Nom civil" />
+			<span>Nom civil</span>
+			</label>
+			<label class="has-float-label">
+			<input type="url" name="charPortraitURI" id="charPortraitURI" placeholder="URI du portrait" value="https://sheet.adventureforhire.com/masks/images/portrait-doomed.jpg" data-original-value="https://sheet.adventureforhire.com/masks/images/portrait-doomed.jpg" />
+			<span>URI du portrait</span>
+			</label>
+		</div>
+		<h2>Apparence</h2>
+		<input type="text" name="genders" list="genders" placeholder=""/> <input type="text" name="race" list="races" placeholder=""/> <input type="text" name="charEye" list="charEyes" placeholder=""/> <input type="text" name="clothing" list="clothing" placeholder=""/> <input type="text" name="costume" list="costumes" placeholder=""/>
+		<datalist id="genders">
+			<option value="ambiguous">ambigu</option>
+			<option value="man">homme</option>
+			<option value="shifting">variable</option>
+			<option value="transgressing">transgenre</option>
+			<option value="woman">femme</option>
+		</datalist>
+		<datalist id="races">
+			<option value="Asian or South Asian">asiatique</option>
+			<option value="Black">noir</option>
+			<option value="Hispanic/Latino">latino</option>
+			<option value="Indigenous">indigène</option>
+			<option value="Middle Eastern">moyen-oriental</option>
+			<option value="White">blanc</option>
+		</datalist>
+		<datalist id="charEyes">
+			<option value="haunted eyes">regard hanté</option>
+			<option value="angry eyes">regard furieux</option>
+			<option value="empty eyes">regard vide</option>
+			<option value="steely eyes">regard d'acier</option>
+		</datalist>
+		<datalist id="clothing">
+			<option value="casual clothing">tenue modeste</option>
+			<option value="ragged clothing">tenue médicale</option>
+			<option value="rebellious clothing">tenue officielle</option>
+			<option value="garish clothing">tenue autoadaptable</option>
+		</datalist>
+		<datalist id="costumes">
+			<option value="skimpy costume">pas de costume</option>
+			<option value="showy costume">costume autoadaptable</option>
+			<option value="ridiculous costume">costume médical</option>
+			<option value="cheap costume">costume lugubre</option>
+			<option value="no costume">scaphandre de confinement</option>
+		</datalist>
+		<h2>Pouvoirs</h2>
+		<p>Tes pouvoirs sont liés à ton Destin Funeste ; pense à sa nature quand tu les choisis. Choisis-en jusqu'à trois.</p>
+		<div class="abilities">
+			<span class="nowrap"><input type="checkbox" name="abilityOne" id="abilityOne" value="telekinesis"><label for="abilityOne"> télékinésie</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilityTwo" id="abilityTwo" value="body transmutation"><label for="abilityTwo"> transmutation du corps</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilityThree" id="abilityThree" value="memory manipulation"><label for="abilityThree"> manipulation de la mémoire</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilityfour" id="abilityFour" value="superhuman strength and speed"><label for="abilityFour"> force et rapidité surhumaines</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilityFive" id="abilityFive" value="psychic constructs"><label for="abilityFive"> constructions psychiques</label></span>
+			<span class="nowrap"><input type="checkbox" name="abilitySix" id="abilitySix" value="vitality absorption"><label for="abilitySix"> absorption de vitalité</label></span>
+		</div>
+		<h2>Némésis</h2>
+		<p>Tu as une némésis, un ennemi puissant et épique représentant ou incarnant ton Destin Funeste. Le vaincre te demandera de donner tout ce que tu as, dans le temps qu'il te reste.</p>
+		<label class="has-float-label">
+			<textarea rows="1" name="charNemesis" id="charNemesis" placeholder="Qui est ta némésis ?"></textarea>
+			<span>Qui est ta némésis ?</span>
+		</label>
+		<p>À la fin de chaque session, réponds à la question : As-tu fait des progrès dans ta quête pour vaincre ta Némésis ? Si la réponse est oui, coche un potentiel. Si la réponse est non, avance ton Compte à Rebours.</p>
+		<h2>Étiquettes</h2>
+		<p>(à la création, ajoute +1 à l'étiquette de ton choix)</p>
+		<div class="labels" style="max-width: 10em;">
+			<p>Dangereux <input type="number" name="charDanger" min="-2" max="3" value="1" class="alignRight" /></p>
+			<p>Différent <input type="number" name="charFreak" min="-2" max="3" value="1" class="alignRight" /></p>
+			<p>Sauveur <input type="number" name="charSavior" min="-2" max="3" value="1" class="alignRight" /></p>
+			<p>Supérieur <input type="number" name="charSuperior" min="-2" max="3" value="-1" class="alignRight" /></p>
+			<p>Normal <input type="number" name="charMundane" min="-2" max="3" value="0" class="alignRight" /></p>
+		</div>
+		<div class="conditions">
+			<h2>États émotionnels</h2>
+			<input type="checkbox" name="conAfraid" id="conAfraid" value="Afraid"><label for="conAfraid"> Effrayé</label> (-2 pour affronter directement ; récupération : s'enfuir devant une difficulté)<br />
+			<input type="checkbox" name="conAngry" id="conAngry" value="Angry"><label for="conAngry"> Furieux</label> (-2 pour réconforter ou soutenir ou percer le masque ; récupération : blesser quelqu'un ou détruire quelque chose d'important)<br />
+			<input type="checkbox" name="conGuilty" id="conGuilty" value="Guilty"><label for="conGuilty"> Coupable</label> (-2 pour provoquer ou évaluer la situation ; récupération : faire un sacrifice pour absoudre sa culpabilité)<br />
+			<input type="checkbox" name="conHopeless" id="conHopeless" value="Hopeless"><label for="conHopeless"> Désespéré</label> (-2 pour déchaîner tes pouvoirs ; récupération : s'abandonner à la facilité)<br />
+			<input type="checkbox" name="conInsecure" id="conInsecure" value="Insecure"><label for="conInsecure"> Démoralisé</label> (-2 pour défendre ou rejeter l'influence ; récupération : se lancer dans une action imprudente sans en parler à l'équipe)<br />
+		</div>
+		<div class="backstory">
+			<h2>Histoire</h2>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryOne" placeholder="Quand as-tu découvert ton destin funeste pour la première fois ?"></textarea>
+			<span>Quand as-tu découvert ton destin funeste pour la première fois ?</span>
+			</label>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryTwo" placeholder="Comment as-tu obtenu ton Sanctuaire ?"></textarea>
+			<span>Comment as-tu obtenu ton Sanctuaire ?</span>
+			</label>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryThree" placeholder="Pourquoi luttes-tu contre ta Némésis ?"></textarea>
+			<span>Pourquoi luttes-tu contre ta Némésis ?</span>
+			</label>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryFour" placeholder="Qui, en dehors de l'équipe, est crucial pour la défaite de ta Némésis ?"></textarea>
+			<span>Qui, en dehors de l'équipe, est crucial pour la défaite de ta Némésis ?</span>
+			</label>
+			<label class="has-float-label">
+			<textarea rows="1" name="backstoryFive" placeholder="Pourquoi l'équipe a-t-elle de l'importance pour toi ?"></textarea>
+			<span>Pourquoi l'équipe a-t-elle de l'importance pour toi ?</span>
+			</label>
+			<p>Une fois que tu as fini de décrire ton histoire, présente ton personnage aux autres joueurs, puis détermine ce qui est survenu quand ton équipe s'est réunie pour la première fois, tes relations avec les autres membres, et qui a de l'influence sur toi.</p>
+		</div>
+		<h2>Quand notre équipe s'est réunie pour la première fois…</h2>
+		<p>Nous avons payé un prix énorme pour la victoire.</p>
+		<label class="has-float-label">
+			<textarea rows="2" name="firstTogether" placeholder="Quel était ce prix ?"></textarea>
+			<span>Quel était ce prix ?</span>
+		</label>
+		<h2>Relations</h2>
+			Tu as tout dit à <textarea rows="1" name="relationshipOne" class="inline"></textarea> à propos de ton destin et du danger que tu cours.<br />
+			Tu adorerais embrasser <textarea rows="1" name="relationshipTwo" class="inline"></textarea> avant d'affronter ton destin.
+		<h2>Influence</h2>
+		<p>Ces personnes ont de l'importance pour la tâche que tu dois accomplir. Donne de l'influence à deux membres de l'équipe.</p>
+		<label class="has-float-label">
+			<textarea rows="1" name="influenceNotes" placeholder="Notes d'influence"></textarea>
+			<span>Notes d'influence</span>
+		</label>
+		<div class="moves">
+			<h2>Destin funeste</h2>
+			<p>Tu es condamné. Peut-être que tes pouvoirs sont en train de te tuer, ou peut-être que tu es pourchassé impitoyablement, ou peut-être que tu portes en toi l'Apocalypse. D'une manière ou d'une autre, ton avenir est sinistre. Sélectionne deux actes qui, quand tu les accomplis, te rapprochent de ton Destin Funeste :</p>
+			<div class="abilities">
+				<span class="nowrap"><input type="checkbox" name="doomOne" id="doomOne" value="exerting yourself"><label for="doomOne"> te surmener</label></span>
+				<span class="nowrap"><input type="checkbox" name="doomTwo" id="doomTwo" value="injuring innocents"><label for="doomTwo"> blesser des innocents</label></span>
+				<span class="nowrap"><input type="checkbox" name="doomThree" id="doomThree" value="facing danger alone"><label for="doomThree"> affronter seul le danger</label></span>
+				<span class="nowrap"><input type="checkbox" name="doomfour" id="doomFour" value="frightening loved ones"><label for="doomFour"> faire peur à des êtres chers</label></span>
+				<span class="nowrap"><input type="checkbox" name="doomFive" id="doomFive" value="showing mercy"><label for="doomFive"> montrer de la compassion</label></span>
+				<span class="nowrap"><input type="checkbox" name="doomSix" id="doomSix" value="talking about it openly"><label for="doomSix"> en parler ouvertement</label></span>
+			</div>
+			<p>Quand tu effectues l'un de ces actes, coche une case de ton Compte à Rebours :</p>
+			<div><h3>Compte à Rebours : <input type="checkbox" name="doomtrackOne" id="doomtrackOne"><input type="checkbox" name="doomtrackTwo" id="doomtrackTwo"><input type="checkbox" name="doomtrackThree" id="doomtrackThree"><input type="checkbox" name="doomtrackFour" id="doomtrackFour"><input type="checkbox" name="doomtrackFive" id="potentialFive"></h3></div>
+			<p>Quand toutes les cases sont cochées, coche un nouveau Signe du Destin.</p>
+			<h2>Signes du Destin</h2>
+			<p>Tu gagnes de nouveaux pouvoirs à mesure que tu te rapproches de l'inévitable. <b>Choisis un Signe du Destin à la création du personnage.</b> Une fois que tu as pris les cinq Signes du Destin, tu dois prendre « Ton Destin Funeste s'accomplit » la prochaine fois que ton Compte à Rebours se remplit.</p>
+			<div class="charMove">
+				<input type="checkbox" name="moveOne" id="moveOne" value="Dark Visions"><label for="moveOne"> Sombres Prémonitions : </label>
+				Coche ton Compte à Rebours pour avoir une vision en rapport avec la situation actuelle. Après avoir eu cette vision, pose une question au MJ : il répondra honnêtement.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveTwo" id="moveTwo" value="Infinite Powers"><label for="moveTwo"> Pouvoirs infinis :</label>
+				Coche ton Compte à Rebours pour utiliser (une fois) un Pouvoir provenant de n'importe quel livret.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveThree" id="moveThree" value="Portal"><label for="moveThree"> Portail :</label>
+				Coche ton Compte à Rebours pour apparaître dans une scène avec le personnage de ton choix.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveFour" id="moveFour" value="Burning Bright"><label for="moveFour"> En flammes :</label>
+				Coche ton Compte à Rebours pour ignorer une des conditions imposées par le MJ lorsque tu fais appel aux ressources de ton Sanctuaire.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveFive" id="moveFive" value="Bolstered"><label for="moveFive"> Stimulé :</label>
+				Coche ton Compte à Rebours pour utiliser une manœuvre d'adulte, une fois.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveSix" id="moveSix" value="Your doom arrives;"><label for="moveSix"> Ton Destin Funeste s'accomplit :</label> affronte-le et péris.
+			</div>
+			<h2>Sanctuaire</h2>
+			<p>Tu disposes d'un endroit dans lequel tu peux te reposer, récupérer, et méditer sur tes pouvoirs. Choisis et souligne trois ressources disponibles dans ton sanctuaire :</p>
+			<div class="abilities">
+				<span class="nowrap"><input type="checkbox" name="sancfeatOne" id="sancfeatOne" value="An aide or assistant"><label for="sancfeatOne"> un conseiller, un adjoint ou un assistant</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatTwo" id="sancfeatTwo" value="locks and traps"><label for="sancfeatTwo"> des verrous et des pièges</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatThree" id="sancfeatThree" value="a library of valuable tomes"><label for="sancfeatThree"> une bibliothèque d'ouvrages de grande valeur</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatfour" id="sancfeatFour" value="a scattering of ancient relics"><label for="sancfeatFour"> des reliques mystiques éparpillées</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatFive" id="sancfeatFive" value="a teleportal"><label for="sancfeatFive"> un téléportail</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatSix" id="sancfeatSix" value="a containment system"><label for="sancfeatSix"> une enceinte de confinement</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatSeven" id="sancfeatSeven" value="a powerful computer"><label for="sancfeatSeven"> un puissant ordinateur</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatEight" id="sancfeatEight" value="useful tools"><label for="sancfeatEight"> des outils utiles</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatNine" id="sancfeatNine" value="a meditation space"><label for="sancfeatNine"> un espace de méditation</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatTen" id="sanfeatTen" value="a power battery"><label for="sancfeatTen"> une source de pouvoir</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatEleven" id="sancfeatEleven" value="a power enhancement system"><label for="sancfeatEleven"> un système d'amélioration des pouvoirs</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatTwelve" id="sancfeatTwelve" value="healing equipment"><label for="sancfeatTwelve"> de l'équipement médical</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancfeatThirteen" id="sancfeatThirteen" value="art, music, and food"><label for="sancfeatThirteen"> de l'art, de la musique et de la nourriture</label></span>
+			</div>
+			<p>Choisis et souligne deux inconvénients de ton sanctuaire :</p>
+			<div class="abilities">
+				<span class="nowrap"><input type="checkbox" name="sancflawOne" id="sancflawOne" value="Difficult to access"><label for="sancflawOne"> d'accès difficile pour toi</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancflawTwo" id="sancflawTwo" value="draws dangerous attention"><label for="sancflawTwo"> attire une attention dangereuse</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancflawThree" id="sancflawThree" value="location known to many"><label for="sancflawThree"> emplacement connu de nombreuses personnes</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancflawfour" id="sancflawFour" value="easily damaged or tampered with"><label for="sancflawFour"> facilement endommagé ou trafiqué</label></span>
+				<span class="nowrap"><input type="checkbox" name="sancflawFive" id="sancflawFive" value="tied intricately to your doom"><label for="sancflawFive"> lié profondément à ton destin</label></span>
+			</div>
+			<p>Quand tu fais appel aux ressources de ton Sanctuaire pour résoudre un problème, dis ce que tu veux faire. Le MJ te donnera une à quatre conditions à remplir pour y parvenir :</p>
+			<div class="abilities">
+				<span class="nowrap"><input type="checkbox" name="sanccostOne" id="sanccostOne" value="First you must"><label for="sanccostOne"> Avant, tu dois </label> <textarea rows="1" name="sanctextOne" class="inline"></textarea></span>
+				<span class="nowrap"><input type="checkbox" name="sanccostTwo" id="sanccostTwo" value="You'll need help from"><label for="sanccostTwo"> Tu auras besoin de l'aide de</label> <textarea rows="1" name="sanctextTwo" class="inline"></textarea></span>
+				<span class="nowrap"><input type="checkbox" name="sanccostThree" id="sanccostThree" value="You and your team will risk danger from"><label for="sanccostThree"> Toi et ton groupe allez être menacés par</label> <textarea rows="1" name="sanctextThree" class="inline"></textarea></span>
+				<span class="nowrap"><input type="checkbox" name="sanccostFour" id="sanccostFour" value="The best you can do is a lesser version, unreliable and limited"><label for="sanccostFour"> Le mieux que tu peux faire est une version moindre, peu fiable et limitée</label></span>
+				<span class="nowrap"><input type="checkbox" name="sanccostFive" id="sanccostFive" value="You'll need to mark one box on your doom track"><label for="sanccostFive"> Tu devras cocher une case de ton Compte à Rebours</label></span>
+				<span class="nowrap"><input type="checkbox" name="sanccostSix" id="sanccostSix" value="You'll have to obtain"><label for="sanccostSix"> Tu devras obtenir</label> <textarea rows="1" name="sanctextSix" class="inline"></textarea></span>
+		</div>
+		<div>
+		<h2>Moment de Vérité</h2>
+		<p>Les picotements irritants de la peur de ton Destin Funeste, toujours dans ta tête… cela te retient la plupart du temps. Mais ici et maintenant ? Cela te donne la confiance nécessaire pour faire l'impossible. Après tout, qu'est-ce qui pourrait arriver de pire ? Est-ce pire que ton Destin Funeste ? Accomplis l'impossible. Accomplis n'importe quelle prouesse. Mais avance ton Compte à Rebours quand tu auras fini.</p>
+		<label for="truthUnlockOne"> Déverrouiller 1 :</label> <input type="checkbox" name="truthUnlockOne" id="truthUnlockOne"><label for="truthUsedOne"> Utiliser 1 :</label> <input type="checkbox" name="truthUsedOne" id="truthUsedOne">
+		<label for="truthUnlockTwo"> Déverrouiller 2 :</label> <input type="checkbox" name="truthUnlockTwo" id="truthUnlockTwo"><label for="truthUsedTwo"> Utiliser 2 :</label> <input type="checkbox" name="truthUsedTwo" id="truthUsedTwo">
+	</div>
+	<div>
+		<h2>Manœuvres d'équipe</h2>
+		<p>Quand tu célèbres une victoire avec quelqu'un, donne-lui de l'influence sur toi et dépense un point d'équipe pour décocher une case de ton Compte à Rebours.</p>
+		<p>Quand tu partages une vulnérabilité ou une faiblesse avec quelqu'un, donne-lui de l'influence sur toi et demande-lui s'il pense qu'il y a encore un espoir. S'il répond oui, coche un potentiel ou efface une coche de ton Compte à Rebours. S'il répond non, coche un état émotionnel ou une case de ton Compte à Rebours.</p>
+	</div>
+	<div><h2>Potentiel</h2>
+		<p>Quand tu obtiens un 6 ou moins, coche un potentiel.</p>
+		<div><input type="checkbox" name="potentialOne" id="potentialOne"><input type="checkbox" name="potentialTwo" id="potentialTwo"><input type="checkbox" name="potentialThree" id="potentialThree"><input type="checkbox" name="potentialFour" id="potentialFour"><input type="checkbox" name="potentialFive" id="potentialFive"> </div>
+	</div>
+	<div><h2>Progression</h2>
+		<p>Quand toutes tes cases de potentiel sont cochées, tu progresses. Choisis dans la liste.</p>
+		<input type="checkbox" name="advanceOne" id="advanceOne"> Prends une manœuvre spéciale d'un autre livret<br />
+		<input type="checkbox" name="advanceTwo" id="advanceTwo"> Prends une manœuvre spéciale d'un autre livret<br />
+		<input type="checkbox" name="advanceThree" id="advanceThree"> Prends une manœuvre spéciale d'un autre livret<br />
+		<input type="checkbox" name="advanceFour" id="advanceFour"> Quelqu'un perd son influence sur toi pour toujours ; ajoute 1 à une de tes étiquettes<br />
+		<input type="checkbox" name="advanceSix" id="advanceSix"> Réarrange tes étiquettes comme tu le souhaites et ajoute 1 à l'une d'elles<br />
+		<input type="checkbox" name="advanceSeven" id="advanceSeven"> Déverrouille ton Moment de Vérité<br />
+		<input type="checkbox" name="advanceEight" id="advanceEight"> Décoche un Signe du Destin ; tu perds l'accès à cette manœuvre pour l'instant<br />
+		<input type="checkbox" name="advanceFive" id="advanceFive"> Prends Accumulation et trois Embrasements (du livret de la Nova)<br />
+		<p>Quand tu as coché au moins cinq des cases ci-dessus, tu peux cocher les cases ci-dessous.</p>
+		<input type="checkbox" name="advanceNine" id="advanceNine"> Déverrouille ton Moment de Vérité une deuxième fois<br />
+		<input type="checkbox" name="advanceTen" id="advanceTen"> Affronte ton destin selon tes termes ; si tu survis, change de livret<br />
+		<input type="checkbox" name="advanceEleven" id="advanceEleven"> Prends une manœuvre d'adulte<br />
+		<input type="checkbox" name="advanceTwelve" id="advanceTwelve"> Prends une manœuvre d'adulte<br />
+		<input type="checkbox" name="advanceThirteen" id="advanceThirteen"> Verrouille une étiquette et ajoute 1 à une étiquette de ton choix<br />
+		<input type="checkbox" name="advanceFourteen" id="advanceFourteen"> Deviens un Parangon de la ville pour le temps qu'il te reste<br />
+	</div>
+	<h2>Autres manœuvres</h2>
+			<textarea rows=8 name="otherMoves" style="width: 100%;"></textarea>
+	</form>
+	<div class="credits">
+		Masks RPG <a href="https://sheet.adventureforhire.com/">Fiche de Personnage</a> - Sauvegardez et mettez en favori pour stocker votre personnage.<br />by <a href="https://joefulgham.com/">Joe Fulgham</a> / <a href="https://adventureforhire.com/">Adventure For Hire</a><br />Twitter: <a href="https://twitter.com/joefulgham/">@joefulgham</a> | Facebook: <a href="https://www.facebook.com/joefulgham/">/joefulgham</a> | Twitch: <a href="https://www.twitch.tv/joefulgham/">joefulgham</a> | PayPal: <a href="https://paypal.me/joefulgham">joefulgham</a> | <a href="https://ko-fi.com/joefulgham/">Buy me a coffee</a><br />
+		Procurez-vous <a href="https://www.magpiegames.com/masks/">Masks RPG ici</a> !
+	</div>
+
+</body>
+</html>
